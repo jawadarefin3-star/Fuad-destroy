@@ -1,0 +1,2 @@
+# Fuad-destroy
+&lt;!DOCTYPE html> &lt;html> &lt;head>   &lt;title>Fuad destroy&lt;/title>   &lt;style>     body {       background-color: black;       color: red;       text-align: center;       font-family: Arial;       margin-top: 200px;     }     h1 {       font-size: 50px;     }   &lt;/style> &lt;/head> &lt;body>   &lt;h1>Fuad destroy&lt;/h1>   &lt;p>Welcome to my page&lt;/p> &lt;/body> &lt;/html>
